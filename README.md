@@ -7,11 +7,18 @@
 
 Halligan is a vision-language model (VLM) agent designed to solve visual CAPTCHA challenges. It is published in *"Are CAPTCHAs Still Bot-hard? Generalized Visual CAPTCHA Solving with Agentic Vision Language Model"* (USENIX Security'25)
 
-One year later:
+On related news:
 > [!NOTE]
+> openai dot now has a setting to just solve all captchas for the rest of time: https://x.com/swyx/status/2121681368224797014
+>
+> Shawn Wang ([@swyx](https://x.com/swyx)) on November 15, 2026
+>
+> ---
+> 
 > Astra has successfully beat all 48 levels of the “I’m Not a Robot” game: https://t.co/DoDyx2V85v
 > 
 > Sharif Shameem ([@sharifshameem](https://x.com/sharifshameem)) on September 7, 2026
+
 
 > [!IMPORTANT] 
 > **Disclaimer:**
